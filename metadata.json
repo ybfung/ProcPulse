@@ -1,0 +1,6 @@
+{
+  "name": "ProcPulse",
+  "description": "Real-time Android process, CPU, and RAM monitor with batch background termination, pull-down notification shade monitor, and home screen performance widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

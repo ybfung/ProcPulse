@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProcPulse</string>
+    <string name="app_tagline">Real-Time Process &amp; Memory Telemetry</string>
+
+    <!-- Navigation -->
+    <string name="nav_processes">Processes</string>
+    <string name="nav_system">System</string>
+    <string name="nav_history">History</string>
+    <string name="nav_controls">Controls</string>
+
+    <!-- Quick Settings Tile & Whitelist -->
+    <string name="qs_tile_label">ProcPulse</string>
+    <string name="qs_tile_card_title">Quick Settings Tile</string>
+    <string name="qs_tile_card_desc">Add a ProcPulse tile to Android Quick Settings to view live CPU &amp; free RAM or run a 1-tap background sweep from anywhere.</string>
+    <string name="qs_tile_add_button">Add Quick Settings Tile</string>
+    <string name="qs_tile_manual_hint">Swipe down twice from the top of your screen, tap Edit, and drag the ProcPulse tile into Quick Settings.</string>
+    <string name="qs_tile_added">ProcPulse Quick Settings tile added</string>
+    <string name="whitelist_card_title">Protected Apps Whitelist</string>
+    <string name="whitelist_card_desc">Protected apps are automatically skipped by Select BG, Sweep All Background, Home Widget, Quick Settings Tile, and threshold alerts.</string>
+    <string name="whitelist_empty">No protected apps yet. Tap any process to shield it from sweeps.</string>
+    <string name="badge_protected">PROTECTED</string>
+    <string name="history_empty_title">No events recorded yet</string>
+    <string name="history_empty_subtitle">Memory sweeps, terminated processes, and CPU/RAM threshold alerts will appear here automatically.</string>
+    <string name="cd_toggle_protect">Toggle protected whitelist status</string>
+    <string name="cd_remove_protected">Remove from protected list</string>
+
+    <!-- Processes Screen -->
+    <string name="label_cpu">CPU</string>
+    <string name="label_ram">RAM</string>
+    <string name="label_free">Free</string>
+    <string name="label_used">Used</string>
+    <string name="label_cores">Cores</string>
+    <string name="label_temp">Temp</string>
+    <string name="label_uptime">Uptime</string>
+    <string name="filter_all">All</string>
+    <string name="filter_foreground">Foreground</string>
+    <string name="filter_background">Background</string>
+    <string name="sort_cpu_desc">Sorted by CPU ↓</string>
+    <string name="sort_ram_desc">Sorted by RAM ↓</string>
+    <string name="sort_battery_desc">Sorted by Battery ↓</string>
+    <string name="search_processes_hint">Filter processes or packages…</string>
+    <string name="select_all_bg">Select BG</string>
+    <string name="clear_selection">Clear</string>
+    <string name="terminate_selected">Terminate &amp; Free RAM</string>
+    <string name="selected_count_format">%1$d selected</string>
+    <string name="running_processes_count">%1$d active processes</string>
+    <string name="badge_fg">FG</string>
+    <string name="badge_bg">BG</string>
+    <string name="badge_self">THIS APP</string>
+    <string name="metric_os_protected">OS Protected</string>
+    <string name="empty_processes_title">No matching processes</string>
+    <string name="empty_processes_subtitle">Adjust your filter or search query to view active foreground and background processes.</string>
+
+    <!-- Usage Access Banner -->
+    <string name="usage_access_title">Unlock Full Process Telemetry</string>
+    <string name="usage_access_subtitle">Grant Usage Access to monitor live foreground &amp; background app activity across your device.</string>
+    <string name="usage_access_grant">Grant Access</string>
+    <string name="usage_access_granted">Usage Access Active</string>
+
+    <!-- Termination Results -->
+    <string name="termination_result_freed">Signaled %1$d process(es) • Freed %2$s RAM</string>
+    <string name="termination_result_signaled">Signaled %1$d background process(es) to terminate</string>
+    <string name="action_force_stop_settings">System Force Stop</string>
+    <string name="action_terminate_bg">Terminate Background</string>
+    <string name="inspector_pid">Process ID (PID)</string>
+    <string name="inspector_uid">User ID (UID)</string>
+    <string name="inspector_state">Execution State</string>
+    <string name="inspector_cpu_metric">CPU Utilization</string>
+    <string name="inspector_ram_metric">Memory Footprint</string>
+    <string name="inspector_package">Package</string>
+    <string name="inspector_note_sandbox">Android isolates kernel /proc stats for other apps on Android 10+. Background termination frees cached RAM; use System Force Stop for protected foreground services.</string>
+
+    <!-- System Screen -->
+    <string name="system_hardware_title">Hardware &amp; Memory Telemetry</string>
+    <string name="system_cpu_cores_title">CPU Core Frequencies</string>
+    <string name="system_memory_map_title">Memory Allocation</string>
+    <string name="system_quick_sweep">Sweep All Background</string>
+    <string name="system_low_mem_threshold">Low-Memory Threshold</string>
+    <string name="system_battery_thermal">Battery &amp; Thermal</string>
+
+    <!-- Controls / Shade & Widget Screen -->
+    <string name="controls_title">Shade Monitor &amp; Home Widget</string>
+    <string name="shade_card_title">Pull-Down Notification Shade</string>
+    <string name="shade_card_desc">Keep a live real-time process list in the notification shade so you can pull down from the top whenever ProcPulse is minimized.</string>
+    <string name="shade_toggle_label">Live Pull-Down Monitor</string>
+    <string name="shade_auto_minimize_label">Auto-start when minimized</string>
+    <string name="shade_permission_needed">Notification permission is needed to display the live pull-down monitor.</string>
+    <string name="widget_card_title">Home Screen Telemetry Widget</string>
+    <string name="widget_card_desc">Shows live system CPU, RAM usage, and top high-usage processes directly on your home screen.</string>
+    <string name="widget_pin_button">Pin Widget to Home Screen</string>
+    <string name="widget_pin_unavailable">Long-press your home screen and add ProcPulse from the Widgets drawer.</string>
+    <string name="widget_pin_requested">Widget pin request sent to launcher</string>
+    <string name="refresh_interval_title">Telemetry Refresh Rate</string>
+    <string name="theme_selector_title">Interface Theme</string>
+    <string name="theme_dark">Obsidian Dark</string>
+    <string name="theme_light">Telemetry Light</string>
+    <string name="theme_system">System Default</string>
+
+    <!-- Notification & Widget -->
+    <string name="notif_channel_name">Live Process Monitor</string>
+    <string name="notif_channel_desc">Displays real-time CPU, RAM, and top running processes in the pull-down notification shade.</string>
+    <string name="notif_action_refresh">Refresh</string>
+    <string name="notif_action_free_ram">Free RAM</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="widget_description">Live system CPU, RAM, and top high-CPU processes monitor</string>
+    <string name="widget_title">PROCPULSE LIVE</string>
+    <string name="cd_refresh">Refresh telemetry</string>
+    <string name="cd_toggle_shade">Toggle pull-down shade monitor</string>
+    <string name="cd_select_process">Select process for termination</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_app_icon">Application icon</string>
+</resources>
